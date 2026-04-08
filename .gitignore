@@ -1,0 +1,5 @@
+vehicle_price_prediction.csv
+car_price_model.pkl
+.venv/
+__pycache__/
+*.pyc
